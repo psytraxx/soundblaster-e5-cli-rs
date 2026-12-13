@@ -1586,13 +1586,22 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9e1c906769ad99c88eaa54e728060edef082f8e358ff32030cb7c7d315e81109"
 
 [[package]]
-name = "tui-slider"
-version = "0.3.3"
+name = "tui-nuances"
+version = "0.1.14"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fd89f5a52d888c8d183dc93493440ff7e45e27274b98ef5404a66ff1c8b07b21"
+checksum = "a48c3413b72765fb3fe535a0b5b8a69797c18c0eb89aae9054a6e0c343f602c9"
 dependencies = [
- "crossterm",
  "ratatui",
+]
+
+[[package]]
+name = "tui-slider"
+version = "0.4.10"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "66425298af4a304944a4e0d3f3f339896b3ab43fad6a54cb6bf363891588c046"
+dependencies = [
+ "ratatui",
+ "tui-nuances",
  "unicode-width",
 ]
 
