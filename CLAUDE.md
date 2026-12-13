@@ -1,50 +1,12 @@
-# CLAUDE.md
-
-Guidance for working in this repository.
-
-## What this is
+# soundblaster-e5-cli-rs
 
 Userspace control for the Creative Sound Blaster E5 on Linux, reimplementing
 the SBX DSP control path (bass, treble, surround, crystalizer) that the
 Windows-only Creative control panel provides.
 
-## Non-negotiable conventions
-
-**Always run before considering a change done:**
-
-```sh
-cargo fmt
-cargo clippy --all-targets
-cargo test
-```
-
-All three must be clean. Do not report work as complete otherwise.
-
-**Always keep `CHANGELOG.md` up to date.** Every user-visible change gets a
-dated entry (`YYYY-MM-DD`) under the current version. Add the entry in the
-same change that makes the code change, not afterwards.
-
-**`CHANGELOG.md` is for a non-technical audience.** Write what changed, not
-how — no file paths, struct/function names, byte layouts, crate names, or
-implementation detail. "Bass and surround can now be switched on and off"
-rather than "added `set_bass_enabled`/`id_of` to
-`transport.rs`". If an entry needs a code reference to make sense, it
-belongs in the commit message or a doc comment, not here.
-
-**Documentation states the status quo, not the history of getting there.**
-Every markdown file except `CHANGELOG.md` describes what is true now: here
-is the protocol, here is what we implement, here is what we do not support
-yet. Never narrate the investigation. No "this used to say", no "previously
-believed", no "confirmed what we suspected", no "finding 1 / finding 2", no
-references to earlier analysis passes or to what a previous document
-claimed. When new evidence changes a document, rewrite the affected part so
-it simply reads as correct — do not leave a correction notice behind. The
-history lives in git and in `CHANGELOG.md`, which is the sole exception
-because a changelog is by definition a record of change.
-
-Do keep statements about *verification status* — "read off the device but
-never written to it", "confirmed by ear", "not yet captured". Those describe
-how much we currently trust a fact, which is status quo, not history.
+## Conventions
+- Done means `cargo fmt`, `cargo clippy --all-targets` and `cargo test` are all clean.
+- CHANGELOG: dated entries (`YYYY-MM-DD`) under the current version, in the same change.
 
 ## Architecture
 
